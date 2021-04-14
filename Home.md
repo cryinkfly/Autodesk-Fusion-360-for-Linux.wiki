@@ -13,8 +13,8 @@ Here can you find more about:
 * [https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-)
 * [https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-#installation-on-opensuse-leap--tumbleweed](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-#installation-on-opensuse-leap--tumbleweed)
 * [https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-#installation-on-ubuntu-linux-mint-](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-#installation-on-ubuntu-linux-mint-)
-* [https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-#installation-on-fedora-still-in-progress--](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-#installation-on-fedora-still-in-progress--)
-* [https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-#installation-on-arch-linux-still-in-progress--](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-#installation-on-arch-linux-still-in-progress--)
+* [https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-#installation-on-fedora](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-#installation-on-fedora)
+* [https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-#installation-on-manjaro-based-on-arch-linux](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-#installation-on-manjaro-based-on-arch-linux)
 
 
 
