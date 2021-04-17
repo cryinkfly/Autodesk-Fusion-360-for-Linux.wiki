@@ -4,8 +4,6 @@
 
 ### I use different Linux distributions and wine versions, because so I can check, if this program really works on Linux!
 
-Here and on my other channels, I publish test reports, where you can see, how Fusion 360 works (simulation, animation, ...).
-
 ![production workspace](https://user-images.githubusercontent.com/79079633/109144686-c674ab80-7761-11eb-8a00-c413f15177d5.png)
 
 Here can you find more about: 
