@@ -8,7 +8,7 @@
 
 Here can you find more about: 
 
-* [https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-)
+* [General Information](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-)
 * [Installation on openSUSE Leap & Tumbleweed](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-#installation-on-opensuse-leap--tumbleweed)
 * [Installation on Ubuntu, Linux Mint, ...](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-#installation-on-ubuntu-linux-mint-)
 * [Installation on Fedora](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-#installation-on-fedora)
