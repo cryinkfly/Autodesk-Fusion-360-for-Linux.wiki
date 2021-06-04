@@ -1,0 +1,63 @@
+![graphics-cards](https://user-images.githubusercontent.com/79079633/120801279-42d91080-c541-11eb-9c1e-02261edf5d4a.png)
+
+
+## Graphics Hardware Requirements
+
+If a card is not on my supported list, it doesn't mean that it will not work with Autodesk Fusion 360 on Linux!<br/>
+But when your graphics card should work, then please send me a message so that I can add it to this list.
+
+- DirectX11 (Direct3D 10.1 or greater) = DXVK Mode
+- OpenGL (2.0 or greater) = OpenGL Mode 
+- Dedicated GPU with 1 GB or more of VRAM
+- Integrated graphics with 6 GB or more of RAM
+
+---
+
+## Supported Pro Graphics Cards
+
+#### NVIDIA:
+
+-
+
+#### AMD*:
+
+-
+
+---
+
+## Supported Consumer Graphics Cards
+
+#### NVIDIA:
+
+- NVIDIA Geforce GTX 1080
+- NVIDIA GeForce GTX 1060
+- NVIDIA GeForce GTX 1060 Mobile 6G
+- NVIDIA GeForce GTX 960
+- NVIDIA GeForce GTX 660M
+<br/><br/>
+- NVIDIA GeForce GT 1030
+- NVIDIA GeForce GT 720
+- NVIDIA GeForce GT 710
+
+#### AMD*:
+
+- AMD Radeon R9 390
+- AMD Radeon R9 M375
+<br/><br/>
+- AMD Radeon RX 5700 XT
+<br/><br/>
+- AMD Radeon HD 7970
+
+---
+
+## Supported Intel Graphics
+
+- Intel HD 620
+- Intel HD Graphics 5500
+
+---
+
+#### *Notice:
+
+- Using the amdgpu instead of the radeon driver!
+- If you will use DXVK: https://gist.github.com/probonopd/0fab254aa0b6fc371d8db641822bd530#gistcomment-3700672
