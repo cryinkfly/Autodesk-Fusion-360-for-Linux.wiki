@@ -4,7 +4,7 @@
 ## Graphics Hardware Requirements
 
 If a card is not on my supported list, it doesn't mean that it will not work with Autodesk Fusion 360 on Linux!<br/>
-But when your graphics card should work, then please send me a message so that I can add it to this list.
+But when your graphics card should work, then please [send me a message](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/issues/30) so that I can add it to this list.
 
 - DirectX11 (Direct3D 10.1 or greater) = DXVK Mode
 - OpenGL (2.0 or greater) = OpenGL Mode 
