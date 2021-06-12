@@ -2,7 +2,11 @@
 
 ## General
 
-
+- Installing Autodesk Fusion 360
+- Updating Autodesk Fusion 360
+- Missing some files (NMachineSpecificOptions.txt, ...)
+- Recommended wine version
+- Debugging Tips
 
 ***
 
