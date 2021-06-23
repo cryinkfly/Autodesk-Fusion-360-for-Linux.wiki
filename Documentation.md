@@ -20,3 +20,5 @@
 ***
 
 ## Developers
+
+- [How can I create a log file?](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/issues/4#issuecomment-818821369)
