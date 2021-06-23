@@ -4,11 +4,7 @@
 
 ## General
 
-- Installing Autodesk Fusion 360
-- Updating Autodesk Fusion 360
-- Missing some files (NMachineSpecificOptions.txt, ...)
-- Recommended wine version
-- Debugging Tips
+- [Broken installation in russian locale](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/issues/15)
 
 ***
 
