@@ -12,6 +12,7 @@
 
 ## Customization
 
+- [How to apply OpenGL setting before 1st launch](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/issues/8)
 
 ***
 
