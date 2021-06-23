@@ -6,6 +6,7 @@
 
 - [Broken installation in russian locale](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/issues/15)
 - [Can't synchronize with the cloud](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/releases/tag/v2.6)
+- [Completely uninstalling the packages of Autodesk Fusion 360](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/issues/32)
 
 ***
 
