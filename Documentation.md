@@ -16,6 +16,7 @@
 ## Customization
 
 - [How to apply OpenGL setting before 1st launch](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/issues/8)
+- [You have this problem: sha256 Mismatch Returns](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/issues/49)
 
 ***
 
