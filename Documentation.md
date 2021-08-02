@@ -10,7 +10,7 @@
 - [Some problems with Fusion 360 when I use XWayland!](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/issues/47)
 - [Where can I find the command to running Autodesk Fusion 360 after the installation?](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/issues/44#issuecomment-890552181)
 - [How can I install Autodesk Fusion 360 in another folder or drive?](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/issues/28#issuecomment-890545799)
-- [You have this problem: sha256 Mismatch Returns](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/issues/49)
+- [You have this problem: sha256 Mismatch Returns!](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/issues/49)
 - [I can't install vcrun2019 when I have installed vcrun2017 before!](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/issues/49)
 
 ***
