@@ -17,6 +17,7 @@
 
 - [How to apply OpenGL setting before 1st launch](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/issues/8)
 - [You have this problem: sha256 Mismatch Returns](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/issues/49)
+- [I can't install vcrun2019 when I have installed vcrun2017 before!](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/issues/49)
 
 ***
 
