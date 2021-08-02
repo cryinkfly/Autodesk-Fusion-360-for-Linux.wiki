@@ -6,7 +6,7 @@
 
 - [Broken installation in russian locale!](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/issues/15)
 - [Can't synchronize with the cloud!](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/releases/tag/v2.6)
-- [Completely uninstalling the packages of Autodesk Fusion 360](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/issues/32)
+- [How can I uninstall the packages of Autodesk Fusion 360 on my system?](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/issues/32)
 - [Some problems with Fusion 360 when I use XWayland!](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/issues/47)
 - [Where can I find the command to running Autodesk Fusion 360 after the installation?](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/issues/44#issuecomment-890552181)
 - [How can I install Autodesk Fusion 360 in another folder or drive?](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/issues/28#issuecomment-890545799)
