@@ -15,6 +15,7 @@
 - [Installation-Script wasn't working correctly, when you didn't have the package "dialog" installed!](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/issues/50)
 - [Font Size to tiny on a 4K screen!](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/issues/63#issue-comment-box)
 - [Drawing Workbench doesn't work on my system!](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/issues/17)
+- [You need a program launcher for Autodesk Fusion 360?](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/issues/70)
 
 ***
 
