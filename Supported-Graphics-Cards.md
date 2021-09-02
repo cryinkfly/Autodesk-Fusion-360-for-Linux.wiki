@@ -18,6 +18,7 @@ But when your graphics card should work, then please [send me a message](https:/
 #### NVIDIA:
 
 - NVIDIA Quadro T2000 Max-Q
+- NVIDIA Quadro P2000 Max-Q
 
 #### AMD*:
 
