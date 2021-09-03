@@ -28,7 +28,7 @@
 
 ## Modules
 
-- [OctoPrint for Autodesk® Fusion 360™](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/tree/main/docs/plugins-for-fusion360/octoPrint)
+- [OctoPrint for Autodesk® Fusion 360™](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/tree/main/docs/plugins-for-fusion360/octoprint)
 
 ***
 
