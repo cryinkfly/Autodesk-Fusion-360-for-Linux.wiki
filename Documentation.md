@@ -21,7 +21,8 @@
 
 ## Customization
 
-- [How to apply OpenGL setting before 1st launch](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/issues/8)
+- [How can you apply OpenGL setting before the 1st launch?](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/issues/8)
+- [Would you like to use Autodesk Fusion 360 with DirectX 9 instead of OpenGL?](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/issues/79)
 
 ***
 
