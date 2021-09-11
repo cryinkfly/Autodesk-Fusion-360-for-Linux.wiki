@@ -22,7 +22,7 @@ But when your graphics card should work, then please [send me a message](https:/
 
 #### AMD*:
 
--
+- AMD Grafikkarte Radeon Pro WX 7100
 
 ---
 
@@ -36,6 +36,8 @@ But when your graphics card should work, then please [send me a message](https:/
 - NVIDIA GeForce GTX 1060 Mobile 6G
 - NVIDIA GeForce GTX 960
 - NVIDIA GeForce GTX 660M
+<br/><br/>
+- NVIDIA GeForce MX330
 <br/><br/>
 - NVIDIA GeForce GT 1030
 - NVIDIA GeForce GT 720
