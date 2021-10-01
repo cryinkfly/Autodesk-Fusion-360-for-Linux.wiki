@@ -52,7 +52,8 @@ But when your graphics card should work, then please [send me a message](https:/
 <br/><br/>
 - AMD Radeon RX 6700 XT
 - AMD Radeon RX 5700 XT
-- AMD Radeon RX 5500 XT 
+- AMD Radeon RX 5500 XT
+- AMD Radeon RX 470 
 <br/><br/>
 - AMD Radeon HD 7970
 <br/><br/>
