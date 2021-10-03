@@ -40,11 +40,11 @@ But when your graphics card should work, then please [send me a message](https:/
 - NVIDIA GeForce GTX 960
 - NVIDIA GeForce GTX 660M
 <br/><br/>
-- NVIDIA GeForce MX330
-<br/><br/>
 - NVIDIA GeForce GT 1030
 - NVIDIA GeForce GT 720
 - NVIDIA GeForce GT 710
+<br/><br/>
+- NVIDIA GeForce MX330
 
 #### AMD*:
 
