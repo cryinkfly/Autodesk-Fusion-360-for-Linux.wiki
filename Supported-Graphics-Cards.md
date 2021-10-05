@@ -64,6 +64,8 @@ But when your graphics card should work, then please [send me a message](https:/
 
 ## Supported Intel Graphics
 
+- Intel Xe Graphics (TGL GT2)
+<br/><br/>
 - Intel HD 620
 - Intel HD Graphics 5500
 
