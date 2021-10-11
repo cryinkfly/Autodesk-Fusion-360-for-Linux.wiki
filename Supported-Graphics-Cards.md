@@ -75,4 +75,5 @@ But when your graphics card should work, then please [send me a message](https:/
 #### *Notice:
 
 - Using the amdgpu instead of the radeon driver!
+- Check also this issue: https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/issues/116
 - If you will use DXVK: https://gist.github.com/probonopd/0fab254aa0b6fc371d8db641822bd530#gistcomment-3700672 and https://github.com/doitsujin/dxvk/wiki/Driver-support
