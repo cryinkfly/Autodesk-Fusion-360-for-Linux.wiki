@@ -56,6 +56,7 @@ But when your graphics card should work, then please [send me a message](https:/
 - AMD Radeon RX 5500 XT
 - AMD Radeon RX 470 
 <br/><br/>
+- AMD Radeon HD 8670
 - AMD Radeon HD 7970
 <br/><br/>
 - AMD Radeon Graphics Ryzen 5 PRO 4650G
