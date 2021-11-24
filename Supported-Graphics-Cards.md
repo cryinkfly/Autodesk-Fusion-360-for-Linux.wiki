@@ -39,6 +39,7 @@ But when your graphics card should work, then please [send me a message](https:/
 - NVIDIA GeForce GTX 1060
 - NVIDIA GeForce GTX 1060 Mobile 6G
 - NVIDIA GeForce GTX 960
+- NVIDIA GeForce GTX 840M
 - NVIDIA GeForce GTX 660M
 <br/><br/>
 - NVIDIA GeForce GT 1030
