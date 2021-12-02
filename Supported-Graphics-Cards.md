@@ -23,6 +23,7 @@ But when your graphics card should work, then please [send me a message](https:/
 
 #### AMD*:
 
+- AMD Radeon Pro W6800
 - AMD Radeon Pro WX 7100
 
 ---
