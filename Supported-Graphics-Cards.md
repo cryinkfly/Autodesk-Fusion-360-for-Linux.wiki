@@ -59,6 +59,7 @@ But when your graphics card should work, then please [send me a message](https:/
 - AMD Radeon RX 5700 XT
 - AMD Radeon RX 5500 XT
 - AMD Radeon RX 580
+- AMD Radeon RX 550
 - AMD Radeon RX 470 
 <br/><br/>
 - AMD Radeon HD 8670
