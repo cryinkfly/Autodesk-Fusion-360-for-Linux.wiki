@@ -65,6 +65,12 @@ But when your graphics card should work, then please [send me a message](https:/
 <br/><br/>
 - AMD Radeon HD 8670
 - AMD Radeon HD 7970
+- AMD Radeon HD 7570
+- AMD Radeon HD 6610
+- AMD Radeon HD 6510
+- AMD Radeon HD 5630
+- AMD Radeon HD 5570
+- AMD Radeon HD 5550
 <br/><br/>
 - AMD Radeon Graphics Ryzen 5 PRO 4650G
 
@@ -75,7 +81,8 @@ But when your graphics card should work, then please [send me a message](https:/
 - Intel Xe Graphics (TGL GT2)
 <br/><br/>
 - Intel HD 620
-- Intel HD Graphics 5500
+- Intel HD 5500
+- Intel HD 4000
 
 ---
 
