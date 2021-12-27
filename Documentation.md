@@ -32,7 +32,6 @@
 
 ## Modules & Extensions
 - [Which extensions can I use for Autodesk Fusion 360?](https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/tree/main/files/docs/en-US/extensions)
-- [OctoPrint for Autodesk® Fusion 360™](https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/tree/main/files/docs/en-US/extensions/OctoPrint%20for%20Autodesk%C2%AE%20Fusion%20360%E2%84%A2)
 
 ***
 
