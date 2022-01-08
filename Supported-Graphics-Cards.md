@@ -67,6 +67,7 @@ But when your graphics card should work, then please [send me a message](https:/
 - AMD Radeon HD 8670
 - AMD Radeon HD 7970
 - AMD Radeon HD 7570
+- [AMD Radeon HD 6950](https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/issues/162)
 - AMD Radeon HD 6610
 - AMD Radeon HD 6510
 - AMD Radeon HD 5630
