@@ -19,6 +19,7 @@
 - [You need a program launcher for Autodesk Fusion 360?](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/issues/70)
 - [I can't open Autodesk Fusion 360 after install it on a external drive!](https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/issues/111)
 - [Is it possible to use Autodesk Fusion 360 with the hobby license?](https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/issues/147#issuecomment-987870391)
+- [You get this message in the terminal: "X Error of failed request: GLXBadFBConfig"?](https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/issues/124)
 
 ***
 
