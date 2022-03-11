@@ -21,6 +21,7 @@
 - [Is it possible to use Autodesk Fusion 360 with the hobby license?](https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/issues/147#issuecomment-987870391)
 - [You get this message in the terminal: "X Error of failed request: GLXBadFBConfig"?](https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/issues/124)
 - ["Bad EXE Format" - Script fails to install when WINEARCH and WINEPREFIX are set to win32](https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/issues/177)
+- [Wine can't find ALL the DLLs!](https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/issues/202)
 
 ***
 
