@@ -23,6 +23,7 @@
 - ["Bad EXE Format" - Script fails to install when WINEARCH and WINEPREFIX are set to win32](https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/issues/177)
 - [Wine can't find ALL the DLLs!](https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/issues/202)
 - [Autodesk Fusion 360 can't check the versions for the update!](https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/issues/205)
+- [The Windows in Autodesk Fusion 360 don't scale to the contents!](https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/issues/198)
 
 ***
 
