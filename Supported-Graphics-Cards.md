@@ -86,7 +86,10 @@ But when your graphics card should work, then please [send me a message](https:/
 - Intel HD 5500
 - Intel HD 4000
 
-Please check this link: https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/issues/124
+Please check these links: 
+
+- https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/issues/124
+- https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/issues/213
 
 ---
 
