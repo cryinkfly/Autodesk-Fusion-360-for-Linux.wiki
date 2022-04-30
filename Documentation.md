@@ -25,6 +25,7 @@
 - [Autodesk Fusion 360 can't check the versions for the update!](https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/issues/205)
 - [The Windows in Autodesk Fusion 360 don't scale to the contents!](https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/issues/198)
 - [The file dialog no longer gives me the ability to navigate into the Linux filesystem and is restricted to the Wine filesystem!](https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/issues/218)
+- [The Zenity program is not installed on my computer!](https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/issues/223)
 
 ***
 
