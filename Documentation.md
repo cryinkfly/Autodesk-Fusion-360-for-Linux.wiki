@@ -41,6 +41,20 @@
 
 ---
 
+### Preamble
+
+The information contained herein is for informational purposes only and is subject to change without notice. While every precaution has been taken in the preparation of this document, it may contain technical inaccuracies, omissions and typographical errors, and ich bin nicht under no obligation to update or otherwise correct this information. Ich mache no representations or warranties with respect to the accuracy or completeness of the contents of this document and assumes no liability of any kind, including the implied warranties of non-infringement, merchantability or fitness for particular purposes, with respect to the operation or use of Autodesk Fusion 360 on Linux or other products described herein. No license, including implied or arising by estoppel, to any intellectual property rights is granted by this document. This notice does not change the terms and limitations applicable to the purchase or use of Autodesk products that may be set forth in a separate signed agreement between you and Autodesk.
+
+[Autodesk](https://www.autodesk.com/company/legal-notices-trademarks/intellectual-property/trademarks) is a registered trademark of Autodesk, Inc., and/or its subsidiaries and/or affiliates in the USA and/or other countries.
+
+Linux® is the registered trademark of Linus Torvalds in the U.S. and other countries.
+
+Vulkan and the Vulkan logo are registered trademarks of the Khronos Group Inc.
+
+OpenGL® and the oval logo are trademarks or registered trademarks of Hewlett Packard Enterprise in the United States and/or other countries worldwide.
+
+---
+
 ### Reporting Bugs
 
 On GitHub you have the possibility to submit and make available various bugs, improvement reports or patches using the [bug tracking system](https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/issues). Furthermore, all of these reports are continuously searched to provide clear, accurate details, giving developers an easy way to reproduce the bug and find quick fixes.
