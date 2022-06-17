@@ -13,11 +13,11 @@
 <li class="toctree-l2"><a class="reference internal" href="#">Stack Use Cases</a></li>
 </ul>
 </li>
-<li class="toctree-l1"><a class="reference internal" href="#">Prerequisites</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="#">Downloading the Installer Package</a></li>
-<li class="toctree-l2"><a class="reference internal" href="#">Installing the Installer Package</a></li>
-<li class="toctree-l2"><a class="reference internal" href="#">Installing without the Installer Package</a></li>
-<li class="toctree-l2"><a class="reference internal" href="#">Configuring Access to the Distribution Repository (RHEL and SLE only)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#prerequisites">Prerequisites</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#downloading-the-installer-package">Downloading the Installer Package</a></li>
+<li class="toctree-l2"><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#installing-the-installer-package">Installing the Installer Package</a></li>
+<li class="toctree-l2"><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#installing-without-the-installer-package">Installing without the Installer Package</a></li>
+<li class="toctree-l2"><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#configuring-access-to-the-distribution-repository-rhel-and-sle-only">Configuring Access to the Distribution Repository (RHEL and SLE only)</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="#">Using the <code class="docutils literal notranslate"><span class="pre">fusion360-install</span></code> Script</a><ul>
@@ -62,9 +62,10 @@ OpenGL® and the oval logo are trademarks or registered trademarks of Hewlett Pa
 <div class="contents topic" id="table-of-contents">
 <p class="topic-title">Table of Contents</p>
 <ul class="simple">
-<li><a class="reference internal" href="#prerequisites" id="#">Prerequisites</a><ul>
-<li><a class="reference internal" href="#">Downloading the Installer Package</a></li>
-<li><a class="reference internal" href="#">Installing the Installer Package</a></li>
+<li><a class="reference internal" href="#prerequisites" id="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#prerequisites">Prerequisites</a><ul>
+<li><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#downloading-the-installer-package">Downloading the Installer Package</a></li>
+<li><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#installing-the-installer-package">Installing the Installer Package</a></li>
+<li><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#installing-without-the-installer-package">Installing without the Installer Package</a></li>
 </ul>
 </li>
 </ul>
