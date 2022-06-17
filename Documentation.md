@@ -31,8 +31,8 @@
 <li class="toctree-l2"><a class="reference internal" href="#">Uninstalling the Autodesk Fusion 360 stack</a></li>
 </ul>
 </li>
-<li class="toctree-l1"><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation/_edit#reporting-bugs">Reporting Bugs</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation/_edit#generating-a-bug-report">Generating a Bug Report</a></li>
+<li class="toctree-l1"><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#reporting-bugs">Reporting Bugs</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#generating-a-bug-report">Generating a Bug Report</a></li>
 </ul>
 </li>
 </ul>
