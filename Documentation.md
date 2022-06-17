@@ -31,12 +31,97 @@
 <li class="toctree-l2"><a class="reference internal" href="#">Uninstalling the Autodesk Fusion 360 stack</a></li>
 </ul>
 </li>
-<li class="toctree-l1"><a class="reference internal" href="#">Reporting Bugs</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="#">Generating a Bug Report</a></li>
+<li class="toctree-l1"><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation/_edit#reporting-bugs">Reporting Bugs</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation/_edit#generating-a-bug-report">Generating a Bug Report</a></li>
 </ul>
 </li>
 </ul>
 </div>
+
+---
+
+### Reporting Bugs
+
+On GitHub you have the possibility to submit and make available various bugs, improvement reports or patches using the [bug tracking system](https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/issues). Furthermore, all of these reports are continuously searched to provide clear, accurate details, giving developers an easy way to reproduce the bug and find quick fixes.
+
+If you want to [help](https://github.com/cryinkfly/cryinkfly/blob/main/SPONSORSHIP.md) the project, check out the [bug tracking system](https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/issues) for information, read about severities and priorities, and my videos on [YouTube](https://www.youtube.com/channel/UCJO-EOBPtlVv5OycHkFPcRg).
+
+You are also welcome to fix the error directly as described in the troubleshooting documentation.
+
+### Generating a Bug Report
+
+In order to facilitate efficient investigation, it’s important to include as much detail as possible with the bug report. Perform the following steps before you file a bug report:
+
+<ol class="arabic">
+<li><p class="first">Create a destination folder for the report.</p>
+<div class="admonition tip">
+<p class="first admonition-title">💡 Notice: If you gather several reports, identify them with the date and
+if needed add a number at the end to differentiate between your
+reports, as shown in the following example.</p>
+</div>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>$ <span class="nv">LOGDIR</span><span class="o">=</span>~/LOGS/20220617-1
+$ mkdir -p <span class="nv">$LOGDIR</span>
+$ <span class="nb">cd</span> <span class="nv">$LOGDIR</span>
+</pre></div>
+</div>
+</li>
+<li><p class="first">Gather basic configuration details.</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>$ sudo lshw -c cpu <span class="p">|</span> grep product &gt;&gt; basic.conf
+$ lspci -nn <span class="p">|</span> grep <span class="s2">"VGA\|Display"</span> &gt;&gt; basic.conf
+$ sudo dmidecode -t BIOS <span class="p">|</span> grep Version &gt;&gt; basic.conf
+$ lsb_release -sd &gt;&gt; basic.conf
+$ uname -a &gt;&gt; basic.conf
+</pre></div>
+</div>
+</li>
+<li><p class="first">Create detailed log files by running the following commands:</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>
+$ lsmod <span class="p">|</span> grep amdgpu &gt; lsmod.amdgpu.log
+$ dmesg &gt; dmesg.log
+$ cp /var/log/Xorg.0.log .
+$ <span class="nb">type</span> -p dpkg <span class="o">&amp;&amp;</span> dpkg -l &gt; package.log
+$ <span class="nb">type</span> -p rpm <span class="o">&amp;&amp;</span> rpm -qa &gt; package.log
+</pre></div>
+</div>
+</li>
+<li><p class="first">(Optional) To facilitate in-depth analysis, you can run the
+following commands:</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>$ lspci -vnn &gt; lspci.vnn.log
+$ lspci -nn &gt; lspci.nn.log
+$ sudo dmidecode &gt; dmidecode.log
+$ uname -a &gt; uname.a.log
+$ lsinitramfs /boot/initrd.img-<span class="sb">`</span>uname -r<span class="sb">`</span> &gt; lsinitramfs.log
+$ sudo lshw &gt; lshw.log
+$ modinfo amdgpu &gt; modinfo.amdgpu.log
+$ glxinfo &gt; glxinfo.log
+</pre></div>
+</div>
+</li>
+</ol>
+
+### Capturing the Output of Your Commands to a File
+
+<ol class="arabic">
+<li><p class="first">Start a script session to capture your commands to a log file.</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>$ script /tmp/install-log.txt
+</pre></div>
+</div>
+</li>
+<li><dl class="first docutils">
+<dt>Run all commands you want to capture in the script (for example, install</dt>
+<dd><p class="first last">All-Open base driver).</p>
+</dd>
+</dl>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>$ mkdir -p "$HOME/.fusion360/bin" && cd "$HOME/.fusion360/bin" && wget -N https://raw.githubusercontent.com/cryinkfly/Autodesk-Fusion-360-for-Linux/main/files/builds/stable-branch/bin/install.sh && chmod +x install.sh && ./install.sh
+</pre></div>
+</div>
+</li>
+<li><p class="first">End the capture session.</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>$ <span class="nb">exit</span>
+</pre></div>
+</div>
+</li>
+</ol>
 
 ---
 
