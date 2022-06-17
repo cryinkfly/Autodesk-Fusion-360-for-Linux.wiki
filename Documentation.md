@@ -109,8 +109,8 @@ $ glxinfo &gt; glxinfo.log
 </div>
 </li>
 <li><dl class="first docutils">
-<dt>Run all commands you want to capture in the script (for example, install</dt>
-<dd><p class="first last">All-Open base driver).</p>
+<dt>Run all commands you want to capture in the script (for example, install)</dt>
+<dd>
 </dd>
 </dl>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>$ mkdir -p "$HOME/.fusion360/bin" && cd "$HOME/.fusion360/bin" && wget -N https://raw.githubusercontent.com/cryinkfly/Autodesk-Fusion-360-for-Linux/main/files/builds/stable-branch/bin/install.sh && chmod +x install.sh && ./install.sh
