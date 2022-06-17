@@ -49,7 +49,7 @@ If you want to [help](https://github.com/cryinkfly/cryinkfly/blob/main/SPONSORSH
 
 You are also welcome to fix the error directly as described in the troubleshooting documentation.
 
-### Generating a Bug Report
+#### Generating a Bug Report
 
 In order to facilitate efficient investigation, it’s important to include as much detail as possible with the bug report. Perform the following steps before you file a bug report:
 
@@ -100,7 +100,7 @@ $ glxinfo &gt; glxinfo.log
 </li>
 </ol>
 
-### Capturing the Output of Your Commands to a File
+#### Capturing the Output of Your Commands to a File
 
 <ol class="arabic">
 <li><p class="first">Start a script session to capture your commands to a log file.</p>
