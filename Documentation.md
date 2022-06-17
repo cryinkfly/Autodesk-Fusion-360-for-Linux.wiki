@@ -8,7 +8,7 @@
 
 <div class="table-of-content-wrapper">
 <ul>
-<li class="toctree-l1"><a class="reference internal" href="#">Preamble</a></li>
+<li class="toctree-l1"><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#preamble">Preamble</a></li>
 <li class="toctree-l1"><a class="reference internal" href="#">Overview</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="#">Stack Use Cases</a></li>
 </ul>
