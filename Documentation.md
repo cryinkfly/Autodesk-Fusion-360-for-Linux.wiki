@@ -16,6 +16,8 @@
 <li class="toctree-l1"><a class="reference internal" href="#">Prerequisites</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="#">Downloading the Installer Package</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#">Installing the Installer Package</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#">Installing without the Installer Package</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#">Configuring Access to the Distribution Repository (RHEL and SLE only)</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="#">Using the <code class="docutils literal notranslate"><span class="pre">fusion360-install</span></code> Script</a><ul>
@@ -52,6 +54,49 @@ Linux® is the registered trademark of Linus Torvalds in the U.S. and other coun
 Vulkan and the Vulkan logo are registered trademarks of the Khronos Group Inc.
 
 OpenGL® and the oval logo are trademarks or registered trademarks of Hewlett Packard Enterprise in the United States and/or other countries worldwide.
+
+---
+
+### Prerequisites
+
+<div class="contents topic" id="table-of-contents">
+<p class="topic-title">Table of Contents</p>
+<ul class="simple">
+<li><a class="reference internal" href="#prerequisites" id="#">Prerequisites</a><ul>
+<li><a class="reference internal" href="#">Downloading the Installer Package</a></li>
+<li><a class="reference internal" href="#">Installing the Installer Package</a></li>
+</ul>
+</li>
+</ul>
+</div>
+
+#### Downloading the Installer Package
+
+The Autodesk Fusion 360 for Linux Setup Wizard is delivered as an installer package. Prior to installation, you must first you must first check the [requirements](https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux#-what-are-the-system-requirements-for-autodesk-fusion-360)!
+
+Download the installer package to the system (~/.fusion360/bin), and install it using the install.sh, which will make the installation available on your system.
+
+#### Installing the Installer Package
+
+<div class="highlight-bash notranslate"><div class="highlight"><pre>
+$ mkdir -p "$HOME/.fusion360/bin" && cd "$HOME/.fusion360/bin" && wget -N https://raw.githubusercontent.com/cryinkfly/Autodesk-Fusion-360-for-Linux/main/files/builds/stable-branch/bin/install.sh && chmod +x install.sh && ./install.sh
+</pre></div>
+</div>
+
+#### Installing without the Installer Package
+
+STILL IN PROGRESS!
+
+#### Configuring Access to the Distribution Repository (RHEL and SLE only)
+
+Autodesk Fusion 360 depends on packages provided by Linux distribution vendors and other sources.
+
+The Autodesk Fusion 360 requires access to specific RPMs from Red Hat Enterprise Linux (RHEL) or SUSE Linux Enterprise (SLE) installation media for the purpose of dependency resolution. You must ensure one of the following:
+
+    Have a valid subscription and be connected to Internet during installation.
+    Mount an installation media (for example, DVD, USB key or ISO file). Media mounting instructions for Red Hat systems are provided at https://access.redhat.com/solutions/1355683. For SLE, use YaST to add the installation media as a new repository, see [the SUSE documentation](https://documentation.suse.com/sles/15-SP1/html/SLES-all/cha-deployment-instserver.html#sec-remote-installation-iso) for details.
+
+💡 Notice: It is assumed most customers have a subscription with access to online repositories or are using a Linux distribution which does not require a subscription and has online repositories enabled by default.
 
 ---
 
