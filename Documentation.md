@@ -126,7 +126,7 @@ $ glxinfo &gt; glxinfo.log
 
 ---
 
-### Most searched FAQ questions:
+### Most searched FAQ questions
 
 - [How can I uninstall the packages of Autodesk Fusion 360 on my system?](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/issues/32)
 - [Why I have some problems with Fusion 360 when I use XWayland?](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/issues/47)
