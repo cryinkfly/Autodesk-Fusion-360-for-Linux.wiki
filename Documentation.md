@@ -1,8 +1,46 @@
-![documentation](https://user-images.githubusercontent.com/79079633/121779558-99c39300-cb9c-11eb-8b29-1f011c1fbbcc.png)
+# STILL IN PROGRESS!!!
 
-# Still in progress!!!
+---
 
-## General
+# Autodesk Fusion 360 Software for Linux® Installation 
+
+## Table of Contents
+
+<div class="table-of-content-wrapper">
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="#">Preamble</a></li>
+<li class="toctree-l1"><a class="reference internal" href="#">Overview</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#">Stack Use Cases</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="#">Prerequisites</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#">Downloading the Installer Package</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#">Installing the Installer Package</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="#">Using the <code class="docutils literal notranslate"><span class="pre">fusion360-install</span></code> Script</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#">Script Types</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#">Purpose</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#">Scenarios</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="#">Installing or Uninstalling the Autodesk Fusion 360 stack</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#">Installing the All-Open Use Case</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#">Installing the Sandbox Use Case</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#">Components</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#">Uninstalling the Autodesk Fusion 360 stack</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="#">Reporting Bugs</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#">Generating a Bug Report</a></li>
+</ul>
+</li>
+</ul>
+</div>
+
+---
+
+### General
 
 - [Broken installation in russian locale!](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/issues/15)
 - [Can't synchronize with the cloud!](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/releases/tag/v2.6)
@@ -29,7 +67,7 @@
 
 ***
 
-## Customization
+### Customization
 
 - [How can you apply OpenGL setting before the 1st launch?](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/issues/8)
 - [Would you like to use Autodesk Fusion 360 with DirectX 9 instead of OpenGL?](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/issues/79)
@@ -37,12 +75,12 @@
 
 ***
 
-## Modules & Extensions
+### Modules & Extensions
 - [Which extensions can I use for Autodesk Fusion 360?](https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/tree/main/files/docs/en-US/extensions)
 
 ***
 
-## Developers
+### Developers
 
 - [How can I create a log file?](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/issues/4#issuecomment-818821369)
 - [How to check which version of Fusion 360 is being used?](https://knowledge.autodesk.com/support/fusion-360/troubleshooting/caas/sfdcarticles/sfdcarticles/How-to-check-what-version-of-Fusion-360-is-installed.html)
