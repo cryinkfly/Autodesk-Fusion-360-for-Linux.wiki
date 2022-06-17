@@ -34,7 +34,7 @@
 <li class="toctree-l1"><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#reporting-bugs">Reporting Bugs</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#generating-a-bug-report">Generating a Bug Report</a></li>
 </ul>
-<li class="toctree-l1"><a class="reference internal" href="#">Most searched FAQ questions</a>
+<li class="toctree-l1"><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#most-searched-faq-questions">Most searched FAQ questions</a>
 </li>
 </ul>
 </div>
