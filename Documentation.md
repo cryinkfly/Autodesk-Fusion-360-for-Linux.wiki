@@ -88,7 +88,7 @@ $ mkdir -p "$HOME/.fusion360/bin" && cd "$HOME/.fusion360/bin" && wget -N https:
 
 STILL IN PROGRESS!
 
-- Debian/Ubuntu-based: 
+##### - Debian/Ubuntu-based: 
 
       $ sudo apt-get update
       $ sudo apt-get --allow-releaseinfo-change update #optional
@@ -107,13 +107,13 @@ STILL IN PROGRESS!
       $ sudo apt-get install p7zip p7zip-full p7zip-rar curl winbind cabextract wget
       $ sudo apt-get install --install-recommends winehq-staging
 
-- Red Hat/Fedora-based:
+##### - Red Hat/Fedora-based:
 
 
-- Arch Linux-based/Manjaro:
+##### - Arch Linux-based/Manjaro:
 
 
-- Install/Configure Autodesk Fusion 360:
+##### - Install/Configure Autodesk Fusion 360:
 
       $ mkdir -p $HOME/.fusion360/bin
       $ mkdir -p $HOME/.fusion360/downloads
@@ -123,7 +123,7 @@ STILL IN PROGRESS!
       $ wget https://dl.appstreaming.autodesk.com/production/installers/Fusion%20360%20Admin%20Install.exe -O Fusion360installer.exe
       $ mv "Fusion360installer.exe" "$HOME/.fusion360/downloads/Fusion360installer.exe"
 
-      #optional - Sandbox-Mode
+      # Sandbox-Mode (Optional)
       $ WINEPREFIX=$HOME/.fusion360/wineprefixes/default sh $HOME/.fusion360/bin/winetricks -q sandbox
 
       $ WINEPREFIX=$HOME/.fusion360/wineprefixes/default sh $HOME/.fusion360/bin/winetricks -q atmlib gdiplus corefonts cjkfonts dotnet452 msxml4 msxml6 vcrun2017 fontsmooth=rgb winhttp win10
@@ -131,12 +131,30 @@ STILL IN PROGRESS!
 
       $ cp "$HOME/.fusion360/downloads/Fusion360installer.exe" "$HOME/.fusion360/wineprefixes/default/drive_c/users/$USER/Downloads"
       
-      #You must kill this process after some minutes (~3min.)!
-      #For more information check this link: https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/issues/232
+      # You must kill this process after some minutes (~3min.)!
+      # For more information check this link: https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/issues/232
       $ WINEPREFIX=$HOME/.fusion360/wineprefixes/default wine $HOME/.fusion360/wineprefixes/default/drive_c/users/$USER/Downloads/Fusion360installer.exe
       $ WINEPREFIX=$HOME/.fusion360/wineprefixes/default wine $HOME/.fusion360/wineprefixes/default/drive_c/users/$USER/Downloads/Fusion360installer.exe
 
+      # Select DXVK or OpenGL:
 
+      # DXVK:
+      $ WINEPREFIX=$HOME/.fusion360/wineprefixes/default sh $HOME/.fusion360/bin/winetricks -q dxvk
+      $ wget -N -P $HOME/.fusion360/wineprefixes/default/drive_c/users/$USER/Downloads https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/raw/main/files/builds/stable-branch/driver/video/dxvk/DXVK.reg
+      $ WINEPREFIX=$HOME/.fusion360/wineprefixes/default wine regedit.exe $HOME/.fusion360/wineprefixes/default/drive_c/users/$USER/Downloads/DXVK.reg
+      $ mkdir -p "$WP_DIRECTORY/drive_c/users/$USER/AppData/Roaming/Autodesk/Neutron Platform/Options"
+      $ wget -N https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/raw/main/files/builds/stable-branch/driver/video/dxvk/DXVK.xml
+      $ mv "DXVK.xml" "NMachineSpecificOptions.xml"
+      $ mkdir -p "$WP_DIRECTORY/drive_c/users/$USER/AppData/Local/Autodesk/Neutron Platform/Options"
+      $ wget -N https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/raw/main/files/builds/stable-branch/driver/video/dxvk/DXVK.xml
+      $ mv "DXVK.xml" "NMachineSpecificOptions.xml"
+      $ mkdir -p "$WP_DIRECTORY/drive_c/users/$USER/Application Data/Autodesk/Neutron Platform/Options"
+      $ wget -N https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/raw/main/files/builds/stable-branch/driver/video/dxvk/DXVK.xml
+      $ mv "DXVK.xml" "NMachineSpecificOptions.xml"
+
+
+
+💡 Notice: The winetricks sandbox verb merely removes the desktop integration and Z: drive symlinks and is not a "true" sandbox. It protects against errors rather than malice. It's useful for, e.g., keeping games from saving their settings in random subdirectories of your home directory. But it still ensures that wine, for example, no longer has access permissions to Home! For this reason, the EXE files must be located directly in the Wineprefix folder!
 
 #### Configuring Access to the Distribution Repository (RHEL and SLE only)
 
