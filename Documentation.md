@@ -88,18 +88,27 @@ $ mkdir -p "$HOME/.fusion360/bin" && cd "$HOME/.fusion360/bin" && wget -N https:
 
 STILL IN PROGRESS!
 
+##### - Arch Linux-based/Manjaro:
+
+      # Activate the multilib repository ...
+      $ echo "Enabling the multilib repository ..."
+      $ echo "[multilib]" | sudo tee -a /etc/pacman.conf
+      $ echo "Include = /etc/pacman.d/mirrorlist" | sudo tee -a /etc/pacman.conf
+
+      $ sudo pacman -Sy --needed wine wine-mono wine_gecko winetricks p7zip curl cabextract samba ppp
+
 ##### - Debian/Ubuntu-based: 
 
       $ sudo apt-get update
       $ sudo apt-get --allow-releaseinfo-change update #optional
       $ sudo dpkg --add-architecture i386
 
-      #Debian - Replace the VERSIONNAME & VERSIONUMBER!
+      # Debian - Replace the VERSIONNAME & VERSIONUMBER!
       $ sudo apt-add-repository -r 'deb https://dl.winehq.org/wine-builds/debian/ VERSIONNAME main'
       $ wget -q https://download.opensuse.org/repositories/Emulators:/Wine:/Debian/Debian_VERSIONUMBER//Release.key -O Release.key -O- | sudo apt-key add -
       $ sudo apt-add-repository 'deb https://download.opensuse.org/repositories/Emulators:/Wine:/Debian/Debian_VERSIONUMBER/ ./'
 
-      #Ubuntu - Replace the VERSIONNAME & VERSIONUMBER!
+      # Ubuntu - Replace the VERSIONNAME & VERSIONUMBER!
       $ sudo add-apt-repository -r 'deb https://dl.winehq.org/wine-builds/ubuntu/ VERSIONNAME main'
       $ wget -q https://download.opensuse.org/repositories/Emulators:/Wine:/Debian/xUbuntu_VERSIONUMBER/Release.key -O Release.key -O- | sudo apt-key add -
       $ sudo apt-add-repository 'deb https://download.opensuse.org/repositories/Emulators:/Wine:/Debian/xUbuntu_VERSIONUMBER/ ./'
@@ -109,17 +118,46 @@ STILL IN PROGRESS!
 
 ##### - Red Hat/Fedora-based:
 
+      # Red Hat - Replace the VERSIONUMBER!
+      $ sudo subscription-manager repos --enable codeready-builder-for-rhel-VERSIONUMBER-x86_64-rpms
+      $ sudo rpm -Uvh https://dl.fedoraproject.org/pub/epel/epel-release-latest-VERSIONUMBER.noarch.rpm
+      $ sudo dnf upgrade
+      $ sudo dnf install wine
 
-##### - Arch Linux-based/Manjaro:
+      # Fedora - Replace the VERSIONUMBER!
+      $ sudo dnf update
+      $ sudo dnf upgrade
+      $ sudo dnf install https://mirrors.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm https://mirrors.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-$(rpm -E %fedora).noarch.rpm
+      $ sudo dnf config-manager --add-repo https://download.opensuse.org/repositories/Emulators:/Wine:/Fedora/Fedora_VERSIONUMBER/Emulators:Wine:Fedora.repo
+      $ sudo dnf install p7zip p7zip-plugins curl wget wine cabextract
 
+##### - openSUSE/SUSE-based:
+
+      # openSUSE Leap - Replace the VERSIONUMBER!
+      $ su -c 'zypper up && zypper rr https://download.opensuse.org/repositories/Emulators:/Wine/openSUSE_Leap_VERSIONUMBER/ wine && zypper ar -cfp 95 https://download.opensuse.org/repositories/Emulators:/Wine/openSUSE_Leap_VERSIONUMBER/ wine && zypper install p7zip-full curl wget wine cabextract'
+
+      # openSUSE TW
+      $ su -c 'zypper up && zypper rr https://download.opensuse.org/repositories/Emulators:/Wine/openSUSE_Tumbleweed/ wine && zypper ar -cfp 95 https://download.opensuse.org/repositories/Emulators:/Wine/openSUSE_Tumbleweed/ wine && zypper install p7zip-full curl wget wine cabextract'
+
+##### - Solus-based:
+
+      $ sudo eopkg install -y wine winetricks p7zip curl cabextract samba ppp
+
+##### - Void-based:
+
+      $ sudo xbps-install -Sy wine wine-mono wine-gecko winetricks p7zip curl cabextract samba ppp
+
+##### - Gentoo-based:
+
+      $ sudo emerge -nav virtual/wine app-emulation/winetricks app-emulation/wine-mono app-emulation/wine-gecko app-arch/p7zip app-arch/cabextract net-misc/curl net-fs/samba net-dialup/ppp
 
 ##### - Install/Configure Autodesk Fusion 360:
 
-_For this installation I chose the standard Wineprefix as an example._
+💡 _For this installation I chose the standard Wineprefix as an example._
 
 `WINEPREFIX=$HOME/.fusion360/wineprefixes/default`
 
-_Autodesk Fusion 360 has two possible graphics driver selection options. The first were [DXVK](https://github.com/doitsujin/dxvk). This is a promising new implementation for DirectX 9, 10 & 11 over Vulkan. This should allow for greater performance, and in some cases, even better compatibility, but it doesn't work properly on every computer (see [Driver support](https://github.com/doitsujin/dxvk/wiki/Driver-support))!. And the second option would be OpenGL. Please choose only one of the two options during the installation!_
+💡 _Autodesk Fusion 360 has two possible graphics driver selection options. The first were [DXVK](https://github.com/doitsujin/dxvk). This is a promising new implementation for DirectX 9, 10 & 11 over Vulkan. This should allow for greater performance, and in some cases, even better compatibility, but it doesn't work properly on every computer (see [Driver support](https://github.com/doitsujin/dxvk/wiki/Driver-support))!. And the second option would be OpenGL. Please choose only one of the two options during the installation!_
 
 
       $ mkdir -p $HOME/.fusion360/bin
