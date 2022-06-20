@@ -88,6 +88,56 @@ $ mkdir -p "$HOME/.fusion360/bin" && cd "$HOME/.fusion360/bin" && wget -N https:
 
 STILL IN PROGRESS!
 
+- Debian/Ubuntu-based: 
+
+      $ sudo apt-get update
+      $ sudo apt-get --allow-releaseinfo-change update #optional
+      $ sudo dpkg --add-architecture i386
+
+      #Debian - Replace the VERSIONNAME & VERSIONUMBER!
+      $ sudo apt-add-repository -r 'deb https://dl.winehq.org/wine-builds/debian/ VERSIONNAME main'
+      $ wget -q https://download.opensuse.org/repositories/Emulators:/Wine:/Debian/Debian_VERSIONUMBER//Release.key -O Release.key -O- | sudo apt-key add -
+      $ sudo apt-add-repository 'deb https://download.opensuse.org/repositories/Emulators:/Wine:/Debian/Debian_VERSIONUMBER/ ./'
+
+      #Ubuntu - Replace the VERSIONNAME & VERSIONUMBER!
+      $ sudo add-apt-repository -r 'deb https://dl.winehq.org/wine-builds/ubuntu/ VERSIONNAME main'
+      $ wget -q https://download.opensuse.org/repositories/Emulators:/Wine:/Debian/xUbuntu_VERSIONUMBER/Release.key -O Release.key -O- | sudo apt-key add -
+      $ sudo apt-add-repository 'deb https://download.opensuse.org/repositories/Emulators:/Wine:/Debian/xUbuntu_VERSIONUMBER/ ./'
+
+      $ sudo apt-get install p7zip p7zip-full p7zip-rar curl winbind cabextract wget
+      $ sudo apt-get install --install-recommends winehq-staging
+
+- Red Hat/Fedora-based:
+
+
+- Arch Linux-based/Manjaro:
+
+
+- Install/Configure Autodesk Fusion 360:
+
+      $ mkdir -p $HOME/.fusion360/bin
+      $ mkdir -p $HOME/.fusion360/downloads
+      $ wget -N -P $HOME/.fusion360/bin https://raw.githubusercontent.com/Winetricks/winetricks/master/src/winetricks
+      $ chmod +x $HOME/.fusion360/bin/winetricks
+
+      $ wget https://dl.appstreaming.autodesk.com/production/installers/Fusion%20360%20Admin%20Install.exe -O Fusion360installer.exe
+      $ mv "Fusion360installer.exe" "$HOME/.fusion360/downloads/Fusion360installer.exe"
+
+      #optional - Sandbox-Mode
+      $ WINEPREFIX=$HOME/.fusion360/wineprefixes/default sh $HOME/.fusion360/bin/winetricks -q sandbox
+
+      $ WINEPREFIX=$HOME/.fusion360/wineprefixes/default sh $HOME/.fusion360/bin/winetricks -q atmlib gdiplus corefonts cjkfonts dotnet452 msxml4 msxml6 vcrun2017 fontsmooth=rgb winhttp win10
+      $ WINEPREFIX=$HOME/.fusion360/wineprefixes/default sh $HOME/.fusion360/bin/winetricks -q cjkfonts
+
+      $ cp "$HOME/.fusion360/downloads/Fusion360installer.exe" "$HOME/.fusion360/wineprefixes/default/drive_c/users/$USER/Downloads"
+      
+      #You must kill this process after some minutes (~3min.)!
+      #For more information check this link: https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/issues/232
+      $ WINEPREFIX=$HOME/.fusion360/wineprefixes/default wine $HOME/.fusion360/wineprefixes/default/drive_c/users/$USER/Downloads/Fusion360installer.exe
+      $ WINEPREFIX=$HOME/.fusion360/wineprefixes/default wine $HOME/.fusion360/wineprefixes/default/drive_c/users/$USER/Downloads/Fusion360installer.exe
+
+
+
 #### Configuring Access to the Distribution Repository (RHEL and SLE only)
 
 Autodesk Fusion 360 depends on packages provided by Linux distribution vendors and other sources.
