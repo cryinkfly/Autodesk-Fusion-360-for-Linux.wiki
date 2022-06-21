@@ -54,6 +54,6 @@
  🚀 I personally like this idea and for that reason I will do my best to give you the possibility to use it on Linux too! 🚀
   </br> </br>
 
- <h3>🪧 More information about this project:</h3>
+ <h3>🪧 More information about this project</h3>
  🌍 All information about this project and Autodesk Fusion 360 can be found on this <a href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux">page</a>! 🌍
 </div>
