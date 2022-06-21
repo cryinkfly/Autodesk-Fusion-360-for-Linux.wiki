@@ -226,7 +226,7 @@ $ mkdir -p "$HOME/.fusion360/bin" && cd "$HOME/.fusion360/bin" && wget -N https:
 
       $ mkdir -p $HOME/.local/share/applications/wine/Programs/Autodesk/Fusion360/default
       $ echo "[Desktop Entry]" > $HOME/.local/share/applications/wine/Programs/Autodesk/Fusion360/default/fusion360.desktop
-      $ echo "Name=Autodesk Fusion 360 - $WP_TYPE" >> $HOME/.local/share/applications/wine/Programs/Autodesk/Fusion360/default/fusion360.desktop
+      $ echo "Name=Autodesk Fusion 360 - default" >> $HOME/.local/share/applications/wine/Programs/Autodesk/Fusion360/default/fusion360.desktop
       $ echo "GenericName=CAD Application" >> $HOME/.local/share/applications/wine/Programs/Autodesk/Fusion360/default/fusion360.desktop
       $ echo "GenericName[cs]=Aplikace CAD" >> $HOME/.local/share/applications/wine/Programs/Autodesk/Fusion360/default/fusion360.desktop
       $ echo "GenericName[de]=CAD-Anwendung" >> $HOME/.local/share/applications/wine/Programs/Autodesk/Fusion360/default/fusion360.desktop
