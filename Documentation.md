@@ -161,7 +161,7 @@ $ mkdir -p "$HOME/.fusion360/bin" && cd "$HOME/.fusion360/bin" && wget -N https:
 
 <br>
 
-#### Installation of Autodesk Fusion 360
+##### Installation of Autodesk Fusion 360
 
 💡 _For this installation I chose the standard Wineprefix as an example._
 
@@ -214,7 +214,7 @@ $ mkdir -p "$HOME/.fusion360/bin" && cd "$HOME/.fusion360/bin" && wget -N https:
 
 <br>
 
-#### Create a .desktop file & launcher
+##### Create a .desktop file & launcher
 
       $ echo "WP_BOX='$HOME/.fusion360/wineprefixes/default'" > $HOME/.fusion360/wineprefixes/default/box-run.sh
       $ echo ". $HOME/.fusion360/bin/launcher.sh" >> $HOME/.fusion360/wineprefixes/default/box-run.sh
