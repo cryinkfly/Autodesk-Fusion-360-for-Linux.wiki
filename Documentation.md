@@ -94,7 +94,7 @@ $ mkdir -p "$HOME/.fusion360/bin" && cd "$HOME/.fusion360/bin" && wget -N https:
 
 STILL IN PROGRESS!
 
-##### - Arch Linux-based:
+##### - Arch Linux-based
 
       # Activate the multilib repository ...
       $ echo "Enabling the multilib repository ..."
@@ -103,7 +103,7 @@ STILL IN PROGRESS!
 
       $ sudo pacman -Sy --needed wine wine-mono wine_gecko winetricks p7zip curl cabextract samba ppp
 
-##### - Debian/Ubuntu-based: 
+##### - Debian/Ubuntu-based 
 
       $ sudo apt-get update
       $ sudo apt-get --allow-releaseinfo-change update #optional
@@ -122,7 +122,7 @@ STILL IN PROGRESS!
       $ sudo apt-get install p7zip p7zip-full p7zip-rar curl winbind cabextract wget
       $ sudo apt-get install --install-recommends winehq-staging
 
-##### - Red Hat/Fedora-based:
+##### - Red Hat/Fedora-based
 
       # Red Hat - Replace the VERSIONUMBER!
       $ sudo subscription-manager repos --enable codeready-builder-for-rhel-VERSIONUMBER-x86_64-rpms
@@ -137,7 +137,7 @@ STILL IN PROGRESS!
       $ sudo dnf config-manager --add-repo https://download.opensuse.org/repositories/Emulators:/Wine:/Fedora/Fedora_VERSIONUMBER/Emulators:Wine:Fedora.repo
       $ sudo dnf install p7zip p7zip-plugins curl wget wine cabextract
 
-##### - openSUSE/SUSE-based:
+##### - openSUSE/SUSE-based
 
       # openSUSE Leap - Replace the VERSIONUMBER!
       $ su -c 'zypper up && zypper rr https://download.opensuse.org/repositories/Emulators:/Wine/openSUSE_Leap_VERSIONUMBER/ wine && zypper ar -cfp 95 https://download.opensuse.org/repositories/Emulators:/Wine/openSUSE_Leap_VERSIONUMBER/ wine && zypper install p7zip-full curl wget wine cabextract'
@@ -145,21 +145,21 @@ STILL IN PROGRESS!
       # openSUSE TW
       $ su -c 'zypper up && zypper rr https://download.opensuse.org/repositories/Emulators:/Wine/openSUSE_Tumbleweed/ wine && zypper ar -cfp 95 https://download.opensuse.org/repositories/Emulators:/Wine/openSUSE_Tumbleweed/ wine && zypper install p7zip-full curl wget wine cabextract'
 
-##### - Solus-based:
+##### - Solus-based
 
       $ sudo eopkg install -y wine winetricks p7zip curl cabextract samba ppp
 
-##### - Void-based:
+##### - Void-based
 
       $ sudo xbps-install -Sy wine wine-mono wine-gecko winetricks p7zip curl cabextract samba ppp
 
-##### - Gentoo-based:
+##### - Gentoo-based
 
       $ sudo emerge -nav virtual/wine app-emulation/winetricks app-emulation/wine-mono app-emulation/wine-gecko app-arch/p7zip app-arch/cabextract net-misc/curl net-fs/samba net-dialup/ppp
 
 
 
-##### - Install/Configure Autodesk Fusion 360:
+##### - Install/Configure
 
 💡 _For this installation I chose the standard Wineprefix as an example._
 
@@ -210,7 +210,7 @@ STILL IN PROGRESS!
 
 💡 Notice: The winetricks sandbox verb merely removes the desktop integration and Z: drive symlinks and is not a "true" sandbox. It protects against errors rather than malice. It's useful for, e.g., keeping games from saving their settings in random subdirectories of your home directory. But it still ensures that wine, for example, no longer has access permissions to Home! For this reason, the EXE files must be located directly in the Wineprefix folder!
 
-##### - Create a .desktop file & launcher:
+##### - Create a .desktop file & launcher
 
       $ echo "WP_BOX='$HOME/.fusion360/wineprefixes/default'" > $HOME/.fusion360/wineprefixes/default/box-run.sh
       $ echo ". $HOME/.fusion360/bin/launcher.sh" >> $HOME/.fusion360/wineprefixes/default/box-run.sh
