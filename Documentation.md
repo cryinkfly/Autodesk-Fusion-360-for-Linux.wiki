@@ -272,6 +272,28 @@ The Autodesk Fusion 360 requires access to specific RPMs from Red Hat Enterprise
 
 ---
 
+### Uninstall Autodesk Fusion 360
+
+💡 Notice: For this uninstallation I chose the standard Wineprefix as an example.
+
+`WINEPREFIX=$HOME/.fusion360/wineprefixes/default`
+
+Do you want to uninstall or remove Autodesk Fusion 360 from your system?
+
+If you installed the program using my setup wizard, a shortcut to the uninstaller was also created, which you can use to remove Autodesk Fusion 360 from your computer.
+
+Otherwise, you must remove it manually by running the following commands:
+
+     $ rm $HOME/.local/share/applications/wine/Programs/Autodesk/Fusion360/default
+     $ rm $HOME/.fusion360/wineprefixes/default
+
+     # Remove all files! (Optional)
+     $ rm $HOME/.fusion360
+
+💡 Notice: If you have installed Autodesk Fusion 360 using my script and want to remove it manually yourself, then you must also change or delete other files. For example: `$HOME/.fusion360/logs/wineprefixes.log`
+
+---
+
 ### Reporting Bugs
 
 On GitHub you have the possibility to submit and make available various bugs, improvement reports or patches using the [bug tracking system](https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/issues). Furthermore, all of these reports are continuously searched to provide clear, accurate details, giving developers an easy way to reproduce the bug and find quick fixes.
