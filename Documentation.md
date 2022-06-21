@@ -70,8 +70,6 @@ The Autodesk Fusion 360 for Linux Setup Wizard is delivered as an installer pack
 
 However, some of these requirements (installation of packages) are installed using the setup wizard.
 
-But at least one package is needed. Namely the package [YAD](https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/issues/233)!
-
 Download the installer package to the system (~/.fusion360/bin), and install it using the install.sh, which will make the installation available on your system.
 
 <br>
