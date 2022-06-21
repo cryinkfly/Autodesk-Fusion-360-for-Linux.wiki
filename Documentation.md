@@ -148,7 +148,7 @@ $ mkdir -p "$HOME/.fusion360/bin" && cd "$HOME/.fusion360/bin" && wget -N https:
 
 
 
-##### - Install/Configure
+##### - Install/Configure Wineprefix
 
 💡 _For this installation I chose the standard Wineprefix as an example._
 
