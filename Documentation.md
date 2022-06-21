@@ -13,11 +13,13 @@
 <li class="toctree-l2"><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#downloading-the-installer-package">Downloading the Installer Package</a></li>
 <li class="toctree-l2"><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#installing-the-installer-package">Installing the Installer Package</a></li>
 <li class="toctree-l2"><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#installing-without-the-installer-package">Installing without the Installer Package</a><ul>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
+<li><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#--arch-linux-based">Arch Linux-based</a</li>
+<li><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#--debianubuntu-based">Debian/Ubuntu-based</a</li>
+<li><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#--red-hatfedora-based">Red Hat/Fedora-based</a</li>
+<li><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#--opensusesuse-based">openSUSE/SUSE-based</a</li>
+<li><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#--solus-based">Solus-based</a</li>
+<li><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#--void-based">Void-based</a</li>
+<li><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#--gentoo-based">Gentoo-based</a</li>
 </ul></li>
 <li class="toctree-l2"><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#configuring-access-to-the-distribution-repository-rhel-and-sle-only">Configuring Access to the Distribution Repository (RHEL and SLE only)</a></li>
 </ul>
