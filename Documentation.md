@@ -9,10 +9,6 @@
 <div class="table-of-content-wrapper">
 <ul>
 <li class="toctree-l1"><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#preamble">Preamble</a></li>
-<li class="toctree-l1"><a class="reference internal" href="#">Overview</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="#">Stack Use Cases</a></li>
-</ul>
-</li>
 <li class="toctree-l1"><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#prerequisites">Prerequisites</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#downloading-the-installer-package">Downloading the Installer Package</a></li>
 <li class="toctree-l2"><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#installing-the-installer-package">Installing the Installer Package</a></li>
