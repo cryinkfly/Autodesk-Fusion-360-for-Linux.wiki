@@ -159,7 +159,7 @@ STILL IN PROGRESS!
 
 
 
-#### - Install/Configure Autodesk Fusion 360:
+##### - Install/Configure Autodesk Fusion 360:
 
 💡 _For this installation I chose the standard Wineprefix as an example._
 
@@ -210,7 +210,7 @@ STILL IN PROGRESS!
 
 💡 Notice: The winetricks sandbox verb merely removes the desktop integration and Z: drive symlinks and is not a "true" sandbox. It protects against errors rather than malice. It's useful for, e.g., keeping games from saving their settings in random subdirectories of your home directory. But it still ensures that wine, for example, no longer has access permissions to Home! For this reason, the EXE files must be located directly in the Wineprefix folder!
 
-#### - Create a .desktop file and launcher for Autodesk Fusion 360:
+##### - Create a .desktop file and launcher for Autodesk Fusion 360:
 
       $ echo "WP_BOX='$HOME/.fusion360/wineprefixes/default'" > $HOME/.fusion360/wineprefixes/default/box-run.sh
       $ echo ". $HOME/.fusion360/bin/launcher.sh" >> $HOME/.fusion360/wineprefixes/default/box-run.sh
