@@ -1,7 +1,3 @@
-# STILL IN PROGRESS!!!
-
----
-
 # Autodesk Fusion 360 Software for Linux® Installation 
 
 ## Table of Contents
