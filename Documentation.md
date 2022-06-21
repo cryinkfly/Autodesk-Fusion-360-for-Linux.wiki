@@ -217,6 +217,9 @@ $ mkdir -p "$HOME/.fusion360/bin" && cd "$HOME/.fusion360/bin" && wget -N https:
       $ wget -N -P $HOME/.fusion360/bin https://raw.githubusercontent.com/cryinkfly/Autodesk-Fusion-360-for-Linux/main/files/builds/stable-branch/bin/launcher.sh
       $ chmod +x $HOME/.fusion360/bin/launcher.sh
 
+      $ wget -N -P $HOME/.fusion360/bin https://raw.githubusercontent.com/cryinkfly/Autodesk-Fusion-360-for-Linux/main/files/builds/stable-branch/bin/update.sh
+      $ chmod +x $HOME/.fusion360/bin/update.sh
+
       $ wget -N -P $HOME/.fusion360/graphics https://raw.githubusercontent.com/cryinkfly/Autodesk-Fusion-360-for-Linux/main/files/builds/stable-branch/bin/fusion360.svg
 
       $ rm $HOME/.local/share/applications/wine/Programs/Autodesk/Autodesk\ Fusion\ 360.desktop
