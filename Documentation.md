@@ -67,6 +67,7 @@ OpenGL® and the oval logo are trademarks or registered trademarks of Hewlett Pa
 </ul>
 </div>
 
+<br>
 
 #### Downloading the Installer Package
 
@@ -78,13 +79,18 @@ But at least one package is needed. Namely the package [YAD](https://github.com/
 
 Download the installer package to the system (~/.fusion360/bin), and install it using the install.sh, which will make the installation available on your system.
 
+<br>
 
 #### Installing the Installer Package
+
+Install the package [YAD](https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/issues/233) on your computer and run this command:
 
 <div class="highlight-bash notranslate"><div class="highlight"><pre>
 $ mkdir -p "$HOME/.fusion360/bin" && cd "$HOME/.fusion360/bin" && wget -N https://raw.githubusercontent.com/cryinkfly/Autodesk-Fusion-360-for-Linux/main/files/builds/stable-branch/bin/install.sh && chmod +x install.sh && ./install.sh
 </pre></div>
 </div>
+
+<br>
 
 #### Installing without the Installer Package
 
