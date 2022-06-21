@@ -160,7 +160,7 @@ $ mkdir -p "$HOME/.fusion360/bin" && cd "$HOME/.fusion360/bin" && wget -N https:
 
 ---
 
-#### Configuring Access to the Distribution Repository (RHEL and SLE only)
+##### Configuring Access to the Distribution Repository (RHEL and SLE only)
 
 Autodesk Fusion 360 depends on packages provided by Linux distribution vendors and other sources.
 
