@@ -92,8 +92,6 @@ $ mkdir -p "$HOME/.fusion360/bin" && cd "$HOME/.fusion360/bin" && wget -N https:
 
 #### Installing without the Installer Package
 
-STILL IN PROGRESS!
-
 ##### - Arch Linux-based
 
       # Activate the multilib repository ...
