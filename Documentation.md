@@ -20,19 +20,6 @@
 <li class="toctree-l2"><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#configuring-access-to-the-distribution-repository-rhel-and-sle-only">Configuring Access to the Distribution Repository (RHEL and SLE only)</a></li>
 </ul>
 </li>
-<li class="toctree-l1"><a class="reference internal" href="#">Using the <code class="docutils literal notranslate"><span class="pre">fusion360-install</span></code> Script</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="#">Script Types</a></li>
-<li class="toctree-l2"><a class="reference internal" href="#">Purpose</a></li>
-<li class="toctree-l2"><a class="reference internal" href="#">Scenarios</a></li>
-</ul>
-</li>
-<li class="toctree-l1"><a class="reference internal" href="#">Installing or Uninstalling the Autodesk Fusion 360 stack</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="#">Installing the All-Open Use Case</a></li>
-<li class="toctree-l2"><a class="reference internal" href="#">Installing the Sandbox Use Case</a></li>
-<li class="toctree-l2"><a class="reference internal" href="#">Components</a></li>
-<li class="toctree-l2"><a class="reference internal" href="#">Uninstalling the Autodesk Fusion 360 stack</a></li>
-</ul>
-</li>
 <li class="toctree-l1"><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#reporting-bugs">Reporting Bugs</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#generating-a-bug-report">Generating a Bug Report</a></li>
 </ul>
