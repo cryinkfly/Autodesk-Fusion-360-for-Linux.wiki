@@ -83,7 +83,9 @@ $ mkdir -p "$HOME/.fusion360/bin" && cd "$HOME/.fusion360/bin" && wget -N https:
 
 #### Installing without the Installer Package
 
-##### - Arch Linux-based
+##### Supported Linux Distributions 
+
+###### - Arch Linux-based
 
       # Activate the multilib repository ...
       $ echo "Enabling the multilib repository ..."
@@ -92,7 +94,7 @@ $ mkdir -p "$HOME/.fusion360/bin" && cd "$HOME/.fusion360/bin" && wget -N https:
 
       $ sudo pacman -Sy --needed wine wine-mono wine_gecko winetricks p7zip curl cabextract samba ppp
 
-##### - Debian/Ubuntu-based 
+###### - Debian/Ubuntu-based 
 
       $ sudo apt-get update
       $ sudo apt-get --allow-releaseinfo-change update #optional
@@ -111,7 +113,7 @@ $ mkdir -p "$HOME/.fusion360/bin" && cd "$HOME/.fusion360/bin" && wget -N https:
       $ sudo apt-get install p7zip p7zip-full p7zip-rar curl winbind cabextract wget
       $ sudo apt-get install --install-recommends winehq-staging
 
-##### - Red Hat/Fedora-based
+###### - Red Hat/Fedora-based
 
       # Red Hat - Replace the VERSIONUMBER!
       $ sudo subscription-manager repos --enable codeready-builder-for-rhel-VERSIONUMBER-x86_64-rpms
@@ -126,7 +128,7 @@ $ mkdir -p "$HOME/.fusion360/bin" && cd "$HOME/.fusion360/bin" && wget -N https:
       $ sudo dnf config-manager --add-repo https://download.opensuse.org/repositories/Emulators:/Wine:/Fedora/Fedora_VERSIONUMBER/Emulators:Wine:Fedora.repo
       $ sudo dnf install p7zip p7zip-plugins curl wget wine cabextract
 
-##### - openSUSE/SUSE-based
+###### - openSUSE/SUSE-based
 
       # openSUSE Leap - Replace the VERSIONUMBER!
       $ su -c 'zypper up && zypper rr https://download.opensuse.org/repositories/Emulators:/Wine/openSUSE_Leap_VERSIONUMBER/ wine && zypper ar -cfp 95 https://download.opensuse.org/repositories/Emulators:/Wine/openSUSE_Leap_VERSIONUMBER/ wine && zypper install p7zip-full curl wget wine cabextract'
@@ -134,15 +136,15 @@ $ mkdir -p "$HOME/.fusion360/bin" && cd "$HOME/.fusion360/bin" && wget -N https:
       # openSUSE TW
       $ su -c 'zypper up && zypper rr https://download.opensuse.org/repositories/Emulators:/Wine/openSUSE_Tumbleweed/ wine && zypper ar -cfp 95 https://download.opensuse.org/repositories/Emulators:/Wine/openSUSE_Tumbleweed/ wine && zypper install p7zip-full curl wget wine cabextract'
 
-##### - Solus-based
+###### - Solus-based
 
       $ sudo eopkg install -y wine winetricks p7zip curl cabextract samba ppp
 
-##### - Void-based
+###### - Void-based
 
       $ sudo xbps-install -Sy wine wine-mono wine-gecko winetricks p7zip curl cabextract samba ppp
 
-##### - Gentoo-based
+###### - Gentoo-based
 
       $ sudo emerge -nav virtual/wine app-emulation/winetricks app-emulation/wine-mono app-emulation/wine-gecko app-arch/p7zip app-arch/cabextract net-misc/curl net-fs/samba net-dialup/ppp
 
