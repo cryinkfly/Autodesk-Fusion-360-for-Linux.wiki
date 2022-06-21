@@ -22,13 +22,13 @@
 <li><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#--void-based">Void-based</a</li>
 <li><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#--gentoo-based">Gentoo-based</a</li>
 </ul>
+<li class="toctree-l2"><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#configuring-access-to-the-distribution-repository-rhel-and-sle-only">Configuring Access to the Distribution Repository (RHEL and SLE only)</a></li>
 <li><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#installation-of-autodesk-fusion-360">Installation of Autodesk Fusion 360</a</li>
 <li><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#create-a-desktop-file--launcher">Create a .desktop file & launcher</a</li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#configuring-access-to-the-distribution-repository-rhel-and-sle-only">Configuring Access to the Distribution Repository (RHEL and SLE only)</a></li>
-<li class="toctree-l2"><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#uninstall-autodesk-fusion-360">Uninstall/Remove of Autodesk Fusion 360</a></li>
 </ul></li>
+<li class="toctree-l2"><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#uninstall-autodesk-fusion-360">Uninstall/Remove of Autodesk Fusion 360</a></li>
 <li class="toctree-l1"><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#reporting-bugs">Reporting Bugs</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#generating-a-bug-report">Generating a Bug Report</a></li>
 </ul>
@@ -65,9 +65,8 @@ OpenGL® and the oval logo are trademarks or registered trademarks of Hewlett Pa
 </ul>
 </li>
 </ul>
-</div>
-
 <br>
+</div>
 
 #### Downloading the Installer Package
 
@@ -159,7 +158,20 @@ $ mkdir -p "$HOME/.fusion360/bin" && cd "$HOME/.fusion360/bin" && wget -N https:
 
       $ sudo emerge -nav virtual/wine app-emulation/winetricks app-emulation/wine-mono app-emulation/wine-gecko app-arch/p7zip app-arch/cabextract net-misc/curl net-fs/samba net-dialup/ppp
 
-<br>
+---
+
+#### Configuring Access to the Distribution Repository (RHEL and SLE only)
+
+Autodesk Fusion 360 depends on packages provided by Linux distribution vendors and other sources.
+
+The Autodesk Fusion 360 requires access to specific RPMs from Red Hat Enterprise Linux (RHEL) or SUSE Linux Enterprise (SLE) installation media for the purpose of dependency resolution. You must ensure one of the following:
+
+- Have a valid subscription and be connected to Internet during installation.
+- Mount an installation media (for example, DVD, USB key or ISO file). Media mounting instructions for Red Hat systems are provided at https://access.redhat.com/solutions/1355683. For SLE, use YaST to add the installation media as a new repository, see [the SUSE documentation](https://documentation.suse.com/sles/15-SP1/html/SLES-all/cha-deployment-instserver.html#sec-remote-installation-iso) for details.
+
+💡 Notice: It is assumed most customers have a subscription with access to online repositories or are using a Linux distribution which does not require a subscription and has online repositories enabled by default.
+
+---
 
 ##### Installation of Autodesk Fusion 360
 
@@ -212,7 +224,7 @@ $ mkdir -p "$HOME/.fusion360/bin" && cd "$HOME/.fusion360/bin" && wget -N https:
 
 💡 Notice: The winetricks sandbox verb merely removes the desktop integration and Z: drive symlinks and is not a "true" sandbox. It protects against errors rather than malice. It's useful for, e.g., keeping games from saving their settings in random subdirectories of your home directory. But it still ensures that wine, for example, no longer has access permissions to Home! For this reason, the EXE files must be located directly in the Wineprefix folder!
 
-<br>
+---
 
 ##### Create a .desktop file & launcher
 
@@ -258,17 +270,6 @@ $ mkdir -p "$HOME/.fusion360/bin" && cd "$HOME/.fusion360/bin" && wget -N https:
       $ echo "Icon=$HOME/.fusion360/graphics/fusion360.svg" >> $HOME/.local/share/applications/wine/Programs/Autodesk/Fusion360/default/fusion360.desktop
       $ echo "Terminal=false" >> $HOME/.local/share/applications/wine/Programs/Autodesk/Fusion360/default/fusion360.desktop
       $ echo "Path=$HOME/.fusion360/wineprefixes/default" >> $HOME/.local/share/applications/wine/Programs/Autodesk/Fusion360/default/fusion360.desktop
-
-#### Configuring Access to the Distribution Repository (RHEL and SLE only)
-
-Autodesk Fusion 360 depends on packages provided by Linux distribution vendors and other sources.
-
-The Autodesk Fusion 360 requires access to specific RPMs from Red Hat Enterprise Linux (RHEL) or SUSE Linux Enterprise (SLE) installation media for the purpose of dependency resolution. You must ensure one of the following:
-
-- Have a valid subscription and be connected to Internet during installation.
-- Mount an installation media (for example, DVD, USB key or ISO file). Media mounting instructions for Red Hat systems are provided at https://access.redhat.com/solutions/1355683. For SLE, use YaST to add the installation media as a new repository, see [the SUSE documentation](https://documentation.suse.com/sles/15-SP1/html/SLES-all/cha-deployment-instserver.html#sec-remote-installation-iso) for details.
-
-💡 Notice: It is assumed most customers have a subscription with access to online repositories or are using a Linux distribution which does not require a subscription and has online repositories enabled by default.
 
 ---
 
