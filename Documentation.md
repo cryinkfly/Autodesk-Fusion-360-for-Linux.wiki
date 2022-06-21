@@ -13,6 +13,7 @@
 <li class="toctree-l2"><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#downloading-the-installer-package">Downloading the Installer Package</a></li>
 <li class="toctree-l2"><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#installing-the-installer-package">Installing the Installer Package</a></li>
 <li class="toctree-l2"><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#installing-without-the-installer-package">Installing without the Installer Package</a><ul>
+<li><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#supported-linux-distributions">Supported Linux Distributions</a</li><ul>
 <li><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#--arch-linux-based">Arch Linux-based</a</li>
 <li><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#--debianubuntu-based">Debian/Ubuntu-based</a</li>
 <li><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#--red-hatfedora-based">Red Hat/Fedora-based</a</li>
@@ -20,7 +21,11 @@
 <li><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#--solus-based">Solus-based</a</li>
 <li><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#--void-based">Void-based</a</li>
 <li><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#--gentoo-based">Gentoo-based</a</li>
-</ul></li>
+</ul>
+<li><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#installation-of-autodesk-fusion-360">Installation of Autodesk Fusion 360</a</li>
+<li><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#create-a-desktop-file--launcher">Create a .desktop file & launcher</a</li>
+</ul>
+</li>
 <li class="toctree-l2"><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#configuring-access-to-the-distribution-repository-rhel-and-sle-only">Configuring Access to the Distribution Repository (RHEL and SLE only)</a></li>
 </ul>
 </li>
