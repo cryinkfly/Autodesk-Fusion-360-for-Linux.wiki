@@ -21,7 +21,7 @@
 <li class="toctree-l2"><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#configuring-access-to-the-distribution-repository-rhel-and-sle-only">Configuring Access to the Distribution Repository (RHEL and SLE only)</a></li>
 <li><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#installation-of-autodesk-fusion-360">Installation of Autodesk Fusion 360</a</li>
 <li><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#create-a-desktop-file--launcher">Create a .desktop file & launcher</a</li>
-<li><a class="reference internal" href="#">Install a extension</a</li>
+<li><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#install-a-extension">Install a extension</a</li>
 </ul>
 </li>
 </ul></li>
