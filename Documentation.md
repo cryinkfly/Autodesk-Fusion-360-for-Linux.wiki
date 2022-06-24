@@ -21,6 +21,7 @@
 <li class="toctree-l2"><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#configuring-access-to-the-distribution-repository-rhel-and-sle-only">Configuring Access to the Distribution Repository (RHEL and SLE only)</a></li>
 <li><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#installation-of-autodesk-fusion-360">Installation of Autodesk Fusion 360</a</li>
 <li><a class="reference internal" href="https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/wiki/Documentation#create-a-desktop-file--launcher">Create a .desktop file & launcher</a</li>
+<li><a class="reference internal" href="#">Install a extension</a</li>
 </ul>
 </li>
 </ul></li>
@@ -264,6 +265,26 @@ The Autodesk Fusion 360 requires access to specific RPMs from Red Hat Enterprise
       $ echo "Icon=$HOME/.fusion360/graphics/fusion360.svg" >> $HOME/.local/share/applications/wine/Programs/Autodesk/Fusion360/default/fusion360.desktop
       $ echo "Terminal=false" >> $HOME/.local/share/applications/wine/Programs/Autodesk/Fusion360/default/fusion360.desktop
       $ echo "Path=$HOME/.fusion360/wineprefixes/default" >> $HOME/.local/share/applications/wine/Programs/Autodesk/Fusion360/default/fusion360.desktop
+
+---
+
+##### Install a extension
+
+As you may have already experienced, Autodesk Fusion 360 offers the option of installing [various extensions](https://apps.autodesk.com/FUSION/en/Home/Index). And I have already tested some of these extensions on Linux and you can find the list [here](https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/tree/main/files/docs/en-US/extensions).
+
+But even if the respective extension doesn't appear there, it doesn't mean that it might not work under Linux. So if the case should arise and another extension should run, then please send me a message.
+
+Otherwise, you can, for example, install the "Airfoil Tools" extension by executing the following commands:
+
+      $ mkdir -p "$HOME/.fusion360/extensions"
+      $ cd "$HOME/.fusion360/extensions"
+      $ wget -N https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/raw/main/files/extensions/AirfoilTools_win64.msi &&
+      $ cp AirfoilTools_win64.msi "$HOME/.fusion360/wineprefixes/default/drive_c/users/$USER/Downloads"
+      $ cd "$HOME/.fusion360/wineprefixes/default/drive_c/users/$USER/Downloads"
+      $ WINEPREFIX=$HOME/.fusion360/wineprefixes/default wine msiexec /i AirfoilTools_win64.msi
+
+
+💡 Notice: You can install, repair or remove the extension this way. And in addition, the Autodesk Fusion 360 program must be installed beforehand, otherwise there will be an error!
 
 ---
 
