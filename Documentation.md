@@ -223,6 +223,7 @@ The Autodesk Fusion 360 requires access to specific RPMs from Red Hat Enterprise
 
 ##### Create a .desktop file & launcher
 
+      $ echo "#!/bin/bash" > $HOME/.fusion360/wineprefixes/default/box-run.sh
       $ echo "WP_BOX='$HOME/.fusion360/wineprefixes/default'" > $HOME/.fusion360/wineprefixes/default/box-run.sh
       $ echo ". $HOME/.fusion360/bin/launcher.sh" >> $HOME/.fusion360/wineprefixes/default/box-run.sh
       $ chmod +x $HOME/.fusion360/wineprefixes/default/box-run.sh  
