@@ -35,6 +35,7 @@ But when your graphics card should work, then please [send me a message](https:/
 #### NVIDIA:
 
 - NVIDIA Geforce RTX 3080
+- NVIDIA Geforce RTX 3060
 <br/><br/>
 - NVIDIA GeForce GTX 1080
 - NVIDIA GeForce GTX 1070
@@ -44,6 +45,7 @@ But when your graphics card should work, then please [send me a message](https:/
 - NVIDIA GeForce GTX 1060 Mobile 6G
 - NVIDIA GeForce GTX 960
 - NVIDIA GeForce GTX 840M
+- NVIDIA GeForce GTX 750 TI
 - NVIDIA GeForce GTX 660M
 <br/><br/>
 - NVIDIA GeForce GT 1030
@@ -58,6 +60,7 @@ But when your graphics card should work, then please [send me a message](https:/
 - AMD Radeon R9 M375
 <br/><br/>
 - AMD Radeon RX 6900 XT
+- AMD Radeon RX 6750 XT
 - AMD Radeon RX 6700 XT
 - AMD Radeon RX 5700 XT
 - AMD Radeon RX 5500 XT
