@@ -35,7 +35,9 @@ But when your graphics card should work, then please [send me a message](https:/
 #### NVIDIA:
 
 - NVIDIA Geforce RTX 3080
+- NVIDIA Geforce RTX 3070
 - NVIDIA Geforce RTX 3060
+- NVIDIA Geforce RTX 3050
 <br/><br/>
 - NVIDIA GeForce GTX 1080
 - NVIDIA GeForce GTX 1070
