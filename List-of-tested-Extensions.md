@@ -12,7 +12,7 @@ Airfoil Tools does this optimization for you.
 
 <br>
 
-### Details:
+**Details:**
 
 Download Size: 2.3 MB
 <br>
@@ -34,7 +34,7 @@ The Additive Assistant tool for  Autodesk Fusion 360 has been created for beginn
 
 <br>
 
-### Details:
+**Details:**
 
 Download Size: 1.0 MB
 <br>
@@ -63,7 +63,7 @@ You can use this localization for all types of Fusion 360 licenses, including it
 
 <br>
 
-### Details:
+**Details:**
 
 Download Size: 3.4 MB
 <br>
@@ -92,7 +92,7 @@ Supported HP printers:
 
 <br>
 
-### Details:
+**Details:**
 
 Download Size: 6.6 MB
 <br>
@@ -117,7 +117,7 @@ Gears may be specified in either the 'Normal' or the 'Radial' system or the fixe
 
 <br>
 
-### Details:
+**Details:**
 
 Download Size: 2.0 MB
 <br>
@@ -149,7 +149,7 @@ You can find also more information about the instalation of this plugin [here](h
 
 <br>
 
-### Details:
+**Details:**
 
 Download Size: 6.9 MB
 <br>
@@ -172,7 +172,7 @@ Enables the user to Import/Update parameters from or export them to a CSV (Comma
  
 <br>
 
-### Details:
+**Details:**
 
 Download Size: 0.7 MB
 <br>
@@ -195,7 +195,7 @@ This plug-in is a connector between Autodesk® Fusion 360™ and the "Ultimaker 
 
 <br>
 
-### Details:
+**Details:**
 
 Download Size: 3.5 MB
 <br>
