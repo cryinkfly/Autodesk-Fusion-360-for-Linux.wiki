@@ -1,5 +1,3 @@
-# List of tested Extensions for Autodesk Fusion 360
-
 ## Airfoil Tools: 
 
 Anything, or part of anything that is exposed to a moving gas or liquid can benefit from a streamlined shape. 
