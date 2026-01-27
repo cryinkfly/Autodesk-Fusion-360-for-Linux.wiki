@@ -138,12 +138,12 @@ Link: [Helical Gear Generator](https://apps.autodesk.com/FUSION/de/Detail/Index?
 
 With this plug-in you can send the G-code of your created 3D models directly to the OctoPrint server via Autodesk Fusion 360.
 
-#### Prerequisite:
+**Prerequisite:**
 
 An existing installation of Octoprint (Download and Installation instructions here: https://octoprint.org/download/)
 
 
-### Notice:
+**Notice:**
 
 You can find also more information about the instalation of this plugin [here](https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/tree/main/files/docs/en-US/extensions/OctoPrint%20for%20Autodesk%C2%AE%20Fusion%20360%E2%84%A2)!
 
