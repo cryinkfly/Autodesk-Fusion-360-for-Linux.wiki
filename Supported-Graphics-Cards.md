@@ -99,8 +99,7 @@ Please check these links:
 
 ---
 
-#### *Notice:
-
-- Using the amdgpu instead of the radeon driver!
-- Check also this issue: https://codeberg.org/cryinkfly/Autodesk-Fusion-360-on-Linux/issues/128
-- If you will use DXVK: https://gist.github.com/probonopd/0fab254aa0b6fc371d8db641822bd530#gistcomment-3700672 and https://github.com/doitsujin/dxvk/wiki/Driver-support
+>[!NOTE]
+>- Using the amdgpu instead of the radeon driver!
+>- Check also this issue: https://codeberg.org/cryinkfly/Autodesk-Fusion-360-on-Linux/issues/128
+>- If you will use DXVK: https://gist.github.com/probonopd/0fab254aa0b6fc371d8db641822bd530#gistcomment-3700672 and https://github.com/doitsujin/dxvk/wiki/Driver-support
