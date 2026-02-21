@@ -145,7 +145,7 @@ An existing installation of Octoprint (Download and Installation instructions he
 
 **Notice:**
 
-You can find also more information about the instalation of this plugin [here](https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/tree/main/files/docs/en-US/extensions/OctoPrint%20for%20Autodesk%C2%AE%20Fusion%20360%E2%84%A2)!
+You can find also more information about the instalation of this plugin [here](https://codeberg.org/cryinkfly/Autodesk-Fusion-360-on-Linux/wiki/OctoPrint-for-Autodesk%C2%AE-Fusion-360%E2%84%A2-on-Linux)!
 
 <br>
 
