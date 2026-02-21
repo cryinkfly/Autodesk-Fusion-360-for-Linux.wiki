@@ -4,7 +4,7 @@
 ## Graphics Hardware Requirements
 
 If a card is not on my supported list, it doesn't mean that it will not work with Autodesk Fusion 360 on Linux!<br/>
-But when your graphics card should work, then please [send me a message](https://github.com/cryinkfly/Fusion-360---Linux-Wine-Version-/issues/30) so that I can add it to this list.
+But when your graphics card should work, then please [send me a message](https://codeberg.org/cryinkfly/Autodesk-Fusion-360-on-Linux/issues/30) so that I can add it to this list.
 
 - DirectX11 (Direct3D 10.1 or greater) = DXVK Mode
 - OpenGL (2.0 or greater) = OpenGL Mode 
@@ -73,7 +73,7 @@ But when your graphics card should work, then please [send me a message](https:/
 - AMD Radeon HD 8670
 - AMD Radeon HD 7970
 - AMD Radeon HD 7570
-- [AMD Radeon HD 6950](https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/issues/162)
+- [AMD Radeon HD 6950](https://codeberg.org/cryinkfly/Autodesk-Fusion-360-on-Linux/issues/162)
 - AMD Radeon HD 6610
 - AMD Radeon HD 6510
 - AMD Radeon HD 5630
@@ -94,13 +94,13 @@ But when your graphics card should work, then please [send me a message](https:/
 
 Please check these links: 
 
-- https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/issues/124
-- https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/issues/213
+- https://codeberg.org/cryinkfly/Autodesk-Fusion-360-on-Linux/issues/124
+- https://codeberg.org/cryinkfly/Autodesk-Fusion-360-on-Linux/issues/213
 
 ---
 
 #### *Notice:
 
 - Using the amdgpu instead of the radeon driver!
-- Check also this issue: https://github.com/cryinkfly/Autodesk-Fusion-360-for-Linux/issues/128
+- Check also this issue: https://codeberg.org/cryinkfly/Autodesk-Fusion-360-on-Linux/issues/128
 - If you will use DXVK: https://gist.github.com/probonopd/0fab254aa0b6fc371d8db641822bd530#gistcomment-3700672 and https://github.com/doitsujin/dxvk/wiki/Driver-support
