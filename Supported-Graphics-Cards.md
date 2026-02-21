@@ -1,7 +1,7 @@
 ![graphics-cards](https://user-images.githubusercontent.com/79079633/120801279-42d91080-c541-11eb-9c1e-02261edf5d4a.png)
 
 
-## Graphics Hardware Requirements
+# Graphics Hardware Requirements
 
 If a card is not on my supported list, it doesn't mean that it will not work with Autodesk Fusion 360 on Linux!<br/>
 But when your graphics card should work, then please [send me a message](https://codeberg.org/cryinkfly/Autodesk-Fusion-360-on-Linux/issues/30) so that I can add it to this list.
@@ -15,13 +15,13 @@ But when your graphics card should work, then please [send me a message](https:/
 
 ## Supported Pro Graphics Cards
 
-#### NVIDIA:
+### NVIDIA
 
 - NVIDIA Quadro T2000 Max-Q
 - NVIDIA Quadro P2000 Max-Q
 - NVIDIA Quadro K4200
 
-#### AMD*:
+### AMD*
 
 - AMD Radeon Pro W6800
 - AMD Radeon Pro W6600
@@ -32,7 +32,7 @@ But when your graphics card should work, then please [send me a message](https:/
 
 ## Supported Consumer Graphics Cards
 
-#### NVIDIA:
+### NVIDIA
 
 - NVIDIA Geforce RTX 3080
 - NVIDIA Geforce RTX 3070
@@ -56,7 +56,7 @@ But when your graphics card should work, then please [send me a message](https:/
 <br/><br/>
 - NVIDIA GeForce MX330
 
-#### AMD*:
+### AMD*
 
 - AMD Radeon R9 390
 - AMD Radeon R9 M375
@@ -92,7 +92,7 @@ But when your graphics card should work, then please [send me a message](https:/
 - Intel HD 5500
 - Intel HD 4000
 
-Please check these links: 
+**Please check these links:**
 
 - https://codeberg.org/cryinkfly/Autodesk-Fusion-360-on-Linux/issues/124
 - https://codeberg.org/cryinkfly/Autodesk-Fusion-360-on-Linux/issues/213
